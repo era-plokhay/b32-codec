@@ -1,0 +1,9 @@
+[package]
+name = "b32-codec"
+version = "0.1.0"
+edition = "2021"
+authors = ["Felix Bauer"]
+license = "MIT"
+description = "Encode and decode base32 with padding options."
+
+[dependencies]
